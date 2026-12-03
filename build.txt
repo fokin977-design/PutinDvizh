@@ -1,0 +1,8 @@
+displayName = Putin Dvizh
+author = Alexander
+version = 0.1
+includePDB = false
+includeSource = false
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, Properties\*, .git\*, .gitignore
+languageVersion = 10
+hideResources = false

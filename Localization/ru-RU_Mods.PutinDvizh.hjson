@@ -1,0 +1,41 @@
+Mods: {
+    PutinDvizh: {
+        Items: {
+            TaigaWhistle: {
+                DisplayName: Свисток тайги
+                Tooltip: Призывает ездового медведя — грозу тайги
+            }
+            CraneWings: {
+                DisplayName: Крылья журавля
+                Tooltip: Позволяют летать и медленно падать, словно журавль на юг
+            }
+            JudoGi: {
+                DisplayName: Костюм мастера спорта
+                Tooltip:
+                    '''
+                    Увеличивает урон, скорость и шанс критического удара
+                    рукопашного боя
+                    Ничего личного, просто спорт
+                    '''
+            }
+            HypersonicDagger: {
+                DisplayName: Гиперзвуковой кинжал
+                Tooltip: Метает стремительные клинки, слегка самонаводящиеся на врагов
+            }
+            GinsengTonic: {
+                DisplayName: Настойка женьшеня
+                Tooltip: Даёт бафф «Собранность» на 8 минут
+            }
+        }
+        Buffs: {
+            TaigaBearMount: {
+                DisplayName: Медведь тайги
+                Description: Гроза тайги несёт вас через земли
+            }
+            Composure: {
+                DisplayName: Собранность
+                Description: Защита, крит и урон рукопашного боя увеличены
+            }
+        }
+    }
+}

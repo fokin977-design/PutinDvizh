@@ -1,0 +1,40 @@
+Mods: {
+    PutinDvizh: {
+        Items: {
+            TaigaWhistle: {
+                DisplayName: Taiga Whistle
+                Tooltip: Summons a rideable bear, the terror of the taiga
+            }
+            CraneWings: {
+                DisplayName: Crane Wings
+                Tooltip: Allows flight and slow fall, like a crane heading south
+            }
+            JudoGi: {
+                DisplayName: Master of Sport Gi
+                Tooltip:
+                    '''
+                    Increases melee damage, melee speed and critical strike chance
+                    Nothing personal, just sport
+                    '''
+            }
+            HypersonicDagger: {
+                DisplayName: Hypersonic Dagger
+                Tooltip: Hurls swift blades that slightly home in on enemies
+            }
+            GinsengTonic: {
+                DisplayName: Ginseng Tonic
+                Tooltip: Grants the Composure buff for 8 minutes
+            }
+        }
+        Buffs: {
+            TaigaBearMount: {
+                DisplayName: Taiga Bear
+                Description: The terror of the taiga carries you across the land
+            }
+            Composure: {
+                DisplayName: Composure
+                Description: Defense, melee crit and melee damage increased
+            }
+        }
+    }
+}
