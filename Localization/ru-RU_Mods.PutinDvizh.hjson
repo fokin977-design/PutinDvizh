@@ -26,6 +26,31 @@ Mods: {
                 DisplayName: Настойка женьшеня
                 Tooltip: Даёт бафф «Собранность» на 8 минут
             }
+            DirectLine: {
+                DisplayName: Прямая линия
+                Tooltip: Снимите трубку — Верховный Стратег ответит лично. Призывает босса
+            }
+            SpecialFolder: {
+                DisplayName: Особая папка
+                Tooltip:
+                    '''
+                    +6 защиты
+                    +8% ко всему урону
+                    Содержит планы, которые точно сработают
+                    '''
+            }
+        }
+        NPCs: {
+            Strategist: {
+                DisplayName: Верховный Стратег
+            }
+        }
+        Boss: {
+            StrategistPhase2Message: Верховный Стратег переходит к активным действиям!
+            StrategistDefeatMessage: Стратег отступает. Папка осталась у вас.
+        }
+        Bestiary: {
+            Strategist: Отвечает только по прямой линии. Держит план любой сложности и залп гиперзвуковых кинжалов.
         }
         Buffs: {
             TaigaBearMount: {

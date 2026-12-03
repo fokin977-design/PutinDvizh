@@ -25,6 +25,31 @@ Mods: {
                 DisplayName: Ginseng Tonic
                 Tooltip: Grants the Composure buff for 8 minutes
             }
+            DirectLine: {
+                DisplayName: Direct Line
+                Tooltip: Pick up the phone — the Supreme Strategist will answer personally. Summons a boss
+            }
+            SpecialFolder: {
+                DisplayName: Special Folder
+                Tooltip:
+                    '''
+                    +6 defense
+                    +8% damage to all classes
+                    Contains plans that will definitely work
+                    '''
+            }
+        }
+        NPCs: {
+            Strategist: {
+                DisplayName: Supreme Strategist
+            }
+        }
+        Boss: {
+            StrategistPhase2Message: The Supreme Strategist switches to active measures!
+            StrategistDefeatMessage: The Strategist withdraws. The folder is yours.
+        }
+        Bestiary: {
+            Strategist: Answers only on the direct line. Holds a plan of any complexity and a volley of hypersonic daggers.
         }
         Buffs: {
             TaigaBearMount: {

@@ -1,4 +1,4 @@
-Putin Dvizh (Путинская движуха) — a meme mobility mod for Terraria 1.4.4.
+Putin Dvizh (Путинская движуха) — a meme mobility/content mod for Terraria 1.4.4.
 
 Adds:
 - Taiga Whistle — summons a rideable bear, the terror of the taiga.
@@ -6,5 +6,8 @@ Adds:
 - Master of Sport Gi — judo training outfit that boosts melee combat.
 - Hypersonic Dagger — a fast throwing blade that slightly homes in on enemies.
 - Ginseng Tonic — grants the Composure buff: defense, melee crit and damage.
+- Supreme Strategist boss — summoned with the Direct Line phone; dashes and
+  fires volleys of hypersonic daggers, enrages below half health.
+- Special Folder — boss drop: defense and all-class damage.
 
 All effects are balanced inside the vanilla progression curve.
