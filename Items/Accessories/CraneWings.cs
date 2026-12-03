@@ -1,4 +1,5 @@
 using Terraria;
+using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -6,11 +7,13 @@ namespace PutinDvizh.Items.Accessories
 {
     // Crane wings: flight time a bit above Angel/Demon wings with swift
     // horizontal speed — flying south in style.
+    [AutoloadEquip(EquipType.Wings)]
     public class CraneWings : ModItem
     {
         public override void SetStaticDefaults()
         {
-            Item.EquipType = EquipType.Wings;
+            // Fly time: 160 ticks, horizontal speed 9.5, acceleration x2.6
+            ArmorIDs.Wing.Sets.Stats[Item.wingSlot] = new WingStats(160, 9.5f, 2.6f);
             Item.ResearchUnlockCount = 1;
         }
 
@@ -23,11 +26,6 @@ namespace PutinDvizh.Items.Accessories
             Item.value = Item.sellPrice(gold: 3);
         }
 
-        public override void UpdateAccessory(Player player, bool hideVisual)
-        {
-            player.wingTimeMax = 160;
-        }
-
         public override void VerticalWingSpeeds(Player player, ref float ascentWhenFalling, ref float ascentWhenRising,
             ref float maxCanAscendMultiplier, ref float maxAscentMultiplier, ref float constantAscend)
         {
@@ -36,12 +34,6 @@ namespace PutinDvizh.Items.Accessories
             maxCanAscendMultiplier = 1f;
             maxAscentMultiplier = 3f;
             constantAscend = 0.135f;
-        }
-
-        public override void HorizontalWingSpeeds(Player player, ref float speed, ref float acceleration)
-        {
-            speed = 9.5f;
-            acceleration *= 2.6f;
         }
 
         public override void AddRecipes()

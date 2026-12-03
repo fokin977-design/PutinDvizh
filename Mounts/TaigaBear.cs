@@ -40,7 +40,8 @@ namespace PutinDvizh.Mounts
 
             if (!Main.dedServ)
             {
-                MountData.textureWidth = 56;
+                MountData.textureWidth = MountData.backTexture.Value.Width;
+                MountData.textureHeight = MountData.backTexture.Value.Height;
             }
         }
     }

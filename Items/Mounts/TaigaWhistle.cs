@@ -5,7 +5,7 @@ using PutinDvizh.Mounts;
 
 namespace PutinDvizh.Items.Mounts
 {
-    // Whistle that summons the rideable bear.
+    // Whistle that summons the rideable bear. Mount items are not consumed.
     public class TaigaWhistle : ModItem
     {
         public override void SetStaticDefaults()
@@ -21,6 +21,7 @@ namespace PutinDvizh.Items.Mounts
             Item.useTime = 25;
             Item.useAnimation = 25;
             Item.UseSound = SoundID.Item25;
+            Item.noMelee = true;
             Item.rare = ItemRarityID.Pink;
             Item.value = Item.sellPrice(gold: 5);
             Item.mountType = ModContent.MountType<TaigaBear>();
